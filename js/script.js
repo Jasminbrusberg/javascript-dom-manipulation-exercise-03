@@ -19,6 +19,10 @@ const width = window.innerWidth;
         document.body.style.background = "red";
     }
 
+    else if (width < 1300){
+        document.body.style.background = "green";
+    }
+
     else {
         document.body.style.background = "lightgray"; 
     }
@@ -30,3 +34,9 @@ updateBackground();
 // Kør igen når vinduet ændres
 window.addEventListener("resize", updateBackground);
 
+/* 
+Hvorfor er rækkefølgen af if / else if vigtig?
+- Rækkefølgen er vigtig, fordi JavaScript stopper ved den første betingelse, der er sand.
+Hvad sker der, hvis en bredere betingelse placeres før en smallere?
+- man vil aldrig komme der til fordi det som er mindre er mindre end (<) den næste værdi
+*/
