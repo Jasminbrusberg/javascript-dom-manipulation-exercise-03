@@ -13,6 +13,12 @@ const width = window.innerWidth;
     else {
         document.body.style.background = "lightgray"; 
     }
+
+      else if (width < 900px){
+        document.body.style.background = "blue";
+    }
+
+
 }
 // Kør ved load
 updateBackground();
