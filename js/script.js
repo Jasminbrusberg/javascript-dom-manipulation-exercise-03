@@ -1,4 +1,4 @@
-"use strict";
+"use strict"; 
 
 // Funktion erklæring
 function updateBackground() {
